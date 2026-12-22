@@ -1,0 +1,5 @@
+networkx
+openpyxl
+pandas
+pyvis
+streamlit
